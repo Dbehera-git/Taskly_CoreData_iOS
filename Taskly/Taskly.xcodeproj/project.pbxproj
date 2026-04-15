@@ -1,0 +1,662 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00B666D42F87460E0026DB72 /* TaskTVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 00B666D32F87460E0026DB72 /* TaskTVC.xib */; };
+		00B666D52F87460E0026DB72 /* TaskTVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B666D22F87460E0026DB72 /* TaskTVC.swift */; };
+		00B666DD2F87F6B60026DB72 /* TaskDetailsVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 00B666DC2F87F6B60026DB72 /* TaskDetailsVC.xib */; };
+		00B666DE2F87F6B60026DB72 /* TaskDetailsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B666DB2F87F6B60026DB72 /* TaskDetailsVC.swift */; };
+		00B666E12F8889090026DB72 /* Task+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B666DF2F8889090026DB72 /* Task+CoreDataClass.swift */; };
+		00B666E22F8889090026DB72 /* Task+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B666E02F8889090026DB72 /* Task+CoreDataProperties.swift */; };
+		00B666E62F888BF80026DB72 /* PersistentStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B666E52F888BF80026DB72 /* PersistentStorage.swift */; };
+		00B666EA2F888F290026DB72 /* TaskExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B666E92F888F290026DB72 /* TaskExtension.swift */; };
+		00B666EE2F8DDC0A0026DB72 /* TaskFilterVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B666EC2F8DDC0A0026DB72 /* TaskFilterVC.swift */; };
+		00B666EF2F8DDC0A0026DB72 /* TaskFilterVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 00B666ED2F8DDC0A0026DB72 /* TaskFilterVC.xib */; };
+		00BEC2D62F8741E20041F691 /* AttributeText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00BEC2D52F8741E20041F691 /* AttributeText.swift */; };
+		00E3B5D42F80B301007766A8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5C82F80B301007766A8 /* AppDelegate.swift */; };
+		00E3B5D52F80B301007766A8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5CF2F80B301007766A8 /* SceneDelegate.swift */; };
+		00E3B5D62F80B301007766A8 /* Taskly.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5D02F80B301007766A8 /* Taskly.xcdatamodeld */; };
+		00E3B5D72F80B301007766A8 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5D12F80B301007766A8 /* ViewController.swift */; };
+		00E3B5D82F80B301007766A8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00E3B5C92F80B301007766A8 /* Assets.xcassets */; };
+		00E3B5DA2F80B301007766A8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 00E3B5CC2F80B301007766A8 /* LaunchScreen.storyboard */; };
+		00E3B5DB2F80B301007766A8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 00E3B5CE2F80B301007766A8 /* Main.storyboard */; };
+		00E3B5E32F84990E007766A8 /* NewTaskVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5E12F84990E007766A8 /* NewTaskVC.swift */; };
+		00E3B5E42F84990E007766A8 /* NewTaskVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 00E3B5E22F84990E007766A8 /* NewTaskVC.xib */; };
+		00E3B5E72F84A678007766A8 /* UIViewDesignable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5E62F84A678007766A8 /* UIViewDesignable.swift */; };
+		00E3B5E92F85EBDA007766A8 /* ToastMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5E82F85EBDA007766A8 /* ToastMessage.swift */; };
+		00E3B5F02F85ED3E007766A8 /* DropdownDataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5EF2F85ED3E007766A8 /* DropdownDataModels.swift */; };
+		00E3B5F32F85ED93007766A8 /* DropDownTVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 00E3B5F22F85ED93007766A8 /* DropDownTVC.xib */; };
+		00E3B5F42F85ED93007766A8 /* DropDownTVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5F12F85ED93007766A8 /* DropDownTVC.swift */; };
+		00E3B5F72F85EE63007766A8 /* DropDownVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 00E3B5F62F85EE63007766A8 /* DropDownVC.xib */; };
+		00E3B5F82F85EE63007766A8 /* DropDownVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5F52F85EE63007766A8 /* DropDownVC.swift */; };
+		00E3B5FC2F85F4CE007766A8 /* DatePickerVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 00E3B5FB2F85F4CE007766A8 /* DatePickerVC.xib */; };
+		00E3B5FD2F85F4CE007766A8 /* DatePickerVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5FA2F85F4CE007766A8 /* DatePickerVC.swift */; };
+		00E3B5FF2F85F588007766A8 /* UIButtonDesignable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B5FE2F85F588007766A8 /* UIButtonDesignable.swift */; };
+		00E3B6022F85F70C007766A8 /* Enum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E3B6012F85F70C007766A8 /* Enum.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00B666D22F87460E0026DB72 /* TaskTVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskTVC.swift; sourceTree = "<group>"; };
+		00B666D32F87460E0026DB72 /* TaskTVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TaskTVC.xib; sourceTree = "<group>"; };
+		00B666DB2F87F6B60026DB72 /* TaskDetailsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailsVC.swift; sourceTree = "<group>"; };
+		00B666DC2F87F6B60026DB72 /* TaskDetailsVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TaskDetailsVC.xib; sourceTree = "<group>"; };
+		00B666DF2F8889090026DB72 /* Task+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Task+CoreDataClass.swift"; sourceTree = SOURCE_ROOT; };
+		00B666E02F8889090026DB72 /* Task+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Task+CoreDataProperties.swift"; sourceTree = SOURCE_ROOT; };
+		00B666E52F888BF80026DB72 /* PersistentStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistentStorage.swift; sourceTree = "<group>"; };
+		00B666E92F888F290026DB72 /* TaskExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskExtension.swift; sourceTree = "<group>"; };
+		00B666EC2F8DDC0A0026DB72 /* TaskFilterVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFilterVC.swift; sourceTree = "<group>"; };
+		00B666ED2F8DDC0A0026DB72 /* TaskFilterVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TaskFilterVC.xib; sourceTree = "<group>"; };
+		00BEC2D52F8741E20041F691 /* AttributeText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttributeText.swift; sourceTree = "<group>"; };
+		00E3B5AD2F80B2F6007766A8 /* Taskly.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Taskly.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00E3B5C82F80B301007766A8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		00E3B5C92F80B301007766A8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00E3B5CA2F80B301007766A8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00E3B5CB2F80B301007766A8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		00E3B5CD2F80B301007766A8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		00E3B5CF2F80B301007766A8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		00E3B5D12F80B301007766A8 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		00E3B5D32F80B301007766A8 /* Taskly.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Taskly.xcdatamodel; sourceTree = "<group>"; };
+		00E3B5E12F84990E007766A8 /* NewTaskVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewTaskVC.swift; sourceTree = "<group>"; };
+		00E3B5E22F84990E007766A8 /* NewTaskVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NewTaskVC.xib; sourceTree = "<group>"; };
+		00E3B5E62F84A678007766A8 /* UIViewDesignable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIViewDesignable.swift; sourceTree = "<group>"; };
+		00E3B5E82F85EBDA007766A8 /* ToastMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastMessage.swift; sourceTree = "<group>"; };
+		00E3B5EF2F85ED3E007766A8 /* DropdownDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropdownDataModels.swift; sourceTree = "<group>"; };
+		00E3B5F12F85ED93007766A8 /* DropDownTVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropDownTVC.swift; sourceTree = "<group>"; };
+		00E3B5F22F85ED93007766A8 /* DropDownTVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DropDownTVC.xib; sourceTree = "<group>"; };
+		00E3B5F52F85EE63007766A8 /* DropDownVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropDownVC.swift; sourceTree = "<group>"; };
+		00E3B5F62F85EE63007766A8 /* DropDownVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DropDownVC.xib; sourceTree = "<group>"; };
+		00E3B5FA2F85F4CE007766A8 /* DatePickerVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatePickerVC.swift; sourceTree = "<group>"; };
+		00E3B5FB2F85F4CE007766A8 /* DatePickerVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DatePickerVC.xib; sourceTree = "<group>"; };
+		00E3B5FE2F85F588007766A8 /* UIButtonDesignable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIButtonDesignable.swift; sourceTree = "<group>"; };
+		00E3B6012F85F70C007766A8 /* Enum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Enum.swift; path = Taskly/Resource/Enum.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00E3B5AA2F80B2F6007766A8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00B666D12F8745D80026DB72 /* TaskTVC */ = {
+			isa = PBXGroup;
+			children = (
+				00B666D22F87460E0026DB72 /* TaskTVC.swift */,
+				00B666D32F87460E0026DB72 /* TaskTVC.xib */,
+			);
+			path = TaskTVC;
+			sourceTree = "<group>";
+		};
+		00B666DA2F87F6960026DB72 /* TaskDetails */ = {
+			isa = PBXGroup;
+			children = (
+				00B666DB2F87F6B60026DB72 /* TaskDetailsVC.swift */,
+				00B666DC2F87F6B60026DB72 /* TaskDetailsVC.xib */,
+			);
+			path = TaskDetails;
+			sourceTree = "<group>";
+		};
+		00B666E32F888B9C0026DB72 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				00B666E82F888EB90026DB72 /* EntityExtension */,
+				00B666E72F888DC60026DB72 /* CoreDataService */,
+				00B666E42F888BBB0026DB72 /* PersintentStorage */,
+				00E3B5DC2F849878007766A8 /* CoreDelegate */,
+				00E3B5DD2F849892007766A8 /* LocalDataBase */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		00B666E42F888BBB0026DB72 /* PersintentStorage */ = {
+			isa = PBXGroup;
+			children = (
+				00B666E52F888BF80026DB72 /* PersistentStorage.swift */,
+			);
+			path = PersintentStorage;
+			sourceTree = "<group>";
+		};
+		00B666E72F888DC60026DB72 /* CoreDataService */ = {
+			isa = PBXGroup;
+			children = (
+				00B666DF2F8889090026DB72 /* Task+CoreDataClass.swift */,
+				00B666E02F8889090026DB72 /* Task+CoreDataProperties.swift */,
+			);
+			path = CoreDataService;
+			sourceTree = "<group>";
+		};
+		00B666E82F888EB90026DB72 /* EntityExtension */ = {
+			isa = PBXGroup;
+			children = (
+				00B666E92F888F290026DB72 /* TaskExtension.swift */,
+			);
+			path = EntityExtension;
+			sourceTree = "<group>";
+		};
+		00B666EB2F8DDBDE0026DB72 /* FilterScreen */ = {
+			isa = PBXGroup;
+			children = (
+				00B666EC2F8DDC0A0026DB72 /* TaskFilterVC.swift */,
+				00B666ED2F8DDC0A0026DB72 /* TaskFilterVC.xib */,
+			);
+			path = FilterScreen;
+			sourceTree = "<group>";
+		};
+		00BEC2D42F8741D30041F691 /* AttributeText */ = {
+			isa = PBXGroup;
+			children = (
+				00BEC2D52F8741E20041F691 /* AttributeText.swift */,
+			);
+			path = AttributeText;
+			sourceTree = "<group>";
+		};
+		00E3B5A42F80B2F6007766A8 = {
+			isa = PBXGroup;
+			children = (
+				00E3B5D22F80B301007766A8 /* Taskly */,
+				00E3B5AE2F80B2F6007766A8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		00E3B5AE2F80B2F6007766A8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5AD2F80B2F6007766A8 /* Taskly.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		00E3B5D22F80B301007766A8 /* Taskly */ = {
+			isa = PBXGroup;
+			children = (
+				00B666E32F888B9C0026DB72 /* Application */,
+				00E3B5C92F80B301007766A8 /* Assets.xcassets */,
+				00E3B5E52F84A656007766A8 /* Resource */,
+				00E3B5CA2F80B301007766A8 /* Info.plist */,
+				00E3B5DF2F8498DC007766A8 /* Screen */,
+				00E3B5DE2F8498AD007766A8 /* StoryBoard */,
+			);
+			path = Taskly;
+			sourceTree = "<group>";
+		};
+		00E3B5DC2F849878007766A8 /* CoreDelegate */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5C82F80B301007766A8 /* AppDelegate.swift */,
+				00E3B5CF2F80B301007766A8 /* SceneDelegate.swift */,
+			);
+			path = CoreDelegate;
+			sourceTree = "<group>";
+		};
+		00E3B5DD2F849892007766A8 /* LocalDataBase */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5D02F80B301007766A8 /* Taskly.xcdatamodeld */,
+			);
+			path = LocalDataBase;
+			sourceTree = "<group>";
+		};
+		00E3B5DE2F8498AD007766A8 /* StoryBoard */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5CC2F80B301007766A8 /* LaunchScreen.storyboard */,
+				00E3B5CE2F80B301007766A8 /* Main.storyboard */,
+				00E3B5D12F80B301007766A8 /* ViewController.swift */,
+			);
+			path = StoryBoard;
+			sourceTree = "<group>";
+		};
+		00E3B5DF2F8498DC007766A8 /* Screen */ = {
+			isa = PBXGroup;
+			children = (
+				00B666EB2F8DDBDE0026DB72 /* FilterScreen */,
+				00B666DA2F87F6960026DB72 /* TaskDetails */,
+				00B666D12F8745D80026DB72 /* TaskTVC */,
+				00E3B5F92F85F4B5007766A8 /* DatePicker */,
+				00E3B5EA2F85EC85007766A8 /* DropDown */,
+				00E3B5E02F8498E9007766A8 /* NewTask */,
+			);
+			path = Screen;
+			sourceTree = "<group>";
+		};
+		00E3B5E02F8498E9007766A8 /* NewTask */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5E12F84990E007766A8 /* NewTaskVC.swift */,
+				00E3B5E22F84990E007766A8 /* NewTaskVC.xib */,
+			);
+			path = NewTask;
+			sourceTree = "<group>";
+		};
+		00E3B5E52F84A656007766A8 /* Resource */ = {
+			isa = PBXGroup;
+			children = (
+				00BEC2D42F8741D30041F691 /* AttributeText */,
+				00E3B6002F85F6EE007766A8 /* Constants */,
+				00E3B5E62F84A678007766A8 /* UIViewDesignable.swift */,
+				00E3B5E82F85EBDA007766A8 /* ToastMessage.swift */,
+				00E3B5FE2F85F588007766A8 /* UIButtonDesignable.swift */,
+			);
+			path = Resource;
+			sourceTree = "<group>";
+		};
+		00E3B5EA2F85EC85007766A8 /* DropDown */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5EE2F85ED11007766A8 /* Model */,
+				00E3B5EB2F85ECE6007766A8 /* View */,
+			);
+			path = DropDown;
+			sourceTree = "<group>";
+		};
+		00E3B5EB2F85ECE6007766A8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5ED2F85ECF8007766A8 /* TVC */,
+				00E3B5EC2F85ECF1007766A8 /* XIB */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		00E3B5EC2F85ECF1007766A8 /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5F52F85EE63007766A8 /* DropDownVC.swift */,
+				00E3B5F62F85EE63007766A8 /* DropDownVC.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		00E3B5ED2F85ECF8007766A8 /* TVC */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5F12F85ED93007766A8 /* DropDownTVC.swift */,
+				00E3B5F22F85ED93007766A8 /* DropDownTVC.xib */,
+			);
+			path = TVC;
+			sourceTree = "<group>";
+		};
+		00E3B5EE2F85ED11007766A8 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5EF2F85ED3E007766A8 /* DropdownDataModels.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		00E3B5F92F85F4B5007766A8 /* DatePicker */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B5FA2F85F4CE007766A8 /* DatePickerVC.swift */,
+				00E3B5FB2F85F4CE007766A8 /* DatePickerVC.xib */,
+			);
+			path = DatePicker;
+			sourceTree = "<group>";
+		};
+		00E3B6002F85F6EE007766A8 /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				00E3B6012F85F70C007766A8 /* Enum.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00E3B5AC2F80B2F6007766A8 /* Taskly */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00E3B5C32F80B2F8007766A8 /* Build configuration list for PBXNativeTarget "Taskly" */;
+			buildPhases = (
+				00E3B5A92F80B2F6007766A8 /* Sources */,
+				00E3B5AA2F80B2F6007766A8 /* Frameworks */,
+				00E3B5AB2F80B2F6007766A8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Taskly;
+			packageProductDependencies = (
+			);
+			productName = Taskly;
+			productReference = 00E3B5AD2F80B2F6007766A8 /* Taskly.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00E3B5A52F80B2F6007766A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					00E3B5AC2F80B2F6007766A8 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 00E3B5A82F80B2F6007766A8 /* Build configuration list for PBXProject "Taskly" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00E3B5A42F80B2F6007766A8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 00E3B5AE2F80B2F6007766A8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00E3B5AC2F80B2F6007766A8 /* Taskly */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00E3B5AB2F80B2F6007766A8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00E3B5F32F85ED93007766A8 /* DropDownTVC.xib in Resources */,
+				00E3B5E42F84990E007766A8 /* NewTaskVC.xib in Resources */,
+				00E3B5D82F80B301007766A8 /* Assets.xcassets in Resources */,
+				00E3B5DA2F80B301007766A8 /* LaunchScreen.storyboard in Resources */,
+				00B666D42F87460E0026DB72 /* TaskTVC.xib in Resources */,
+				00B666EF2F8DDC0A0026DB72 /* TaskFilterVC.xib in Resources */,
+				00E3B5FC2F85F4CE007766A8 /* DatePickerVC.xib in Resources */,
+				00E3B5DB2F80B301007766A8 /* Main.storyboard in Resources */,
+				00E3B5F72F85EE63007766A8 /* DropDownVC.xib in Resources */,
+				00B666DD2F87F6B60026DB72 /* TaskDetailsVC.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00E3B5A92F80B2F6007766A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00B666DE2F87F6B60026DB72 /* TaskDetailsVC.swift in Sources */,
+				00E3B5D42F80B301007766A8 /* AppDelegate.swift in Sources */,
+				00E3B5D52F80B301007766A8 /* SceneDelegate.swift in Sources */,
+				00B666E62F888BF80026DB72 /* PersistentStorage.swift in Sources */,
+				00E3B5E72F84A678007766A8 /* UIViewDesignable.swift in Sources */,
+				00BEC2D62F8741E20041F691 /* AttributeText.swift in Sources */,
+				00E3B5F82F85EE63007766A8 /* DropDownVC.swift in Sources */,
+				00E3B5E92F85EBDA007766A8 /* ToastMessage.swift in Sources */,
+				00B666EE2F8DDC0A0026DB72 /* TaskFilterVC.swift in Sources */,
+				00B666D52F87460E0026DB72 /* TaskTVC.swift in Sources */,
+				00B666E12F8889090026DB72 /* Task+CoreDataClass.swift in Sources */,
+				00B666E22F8889090026DB72 /* Task+CoreDataProperties.swift in Sources */,
+				00E3B5E32F84990E007766A8 /* NewTaskVC.swift in Sources */,
+				00E3B5FD2F85F4CE007766A8 /* DatePickerVC.swift in Sources */,
+				00E3B6022F85F70C007766A8 /* Enum.swift in Sources */,
+				00E3B5D62F80B301007766A8 /* Taskly.xcdatamodeld in Sources */,
+				00E3B5F02F85ED3E007766A8 /* DropdownDataModels.swift in Sources */,
+				00E3B5D72F80B301007766A8 /* ViewController.swift in Sources */,
+				00E3B5F42F85ED93007766A8 /* DropDownTVC.swift in Sources */,
+				00B666EA2F888F290026DB72 /* TaskExtension.swift in Sources */,
+				00E3B5FF2F85F588007766A8 /* UIButtonDesignable.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		00E3B5CC2F80B301007766A8 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				00E3B5CB2F80B301007766A8 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		00E3B5CE2F80B301007766A8 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				00E3B5CD2F80B301007766A8 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		00E3B5C42F80B2F8007766A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Taskly/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = coreData.Taskly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		00E3B5C52F80B2F8007766A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Taskly/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = coreData.Taskly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		00E3B5C62F80B2F8007766A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		00E3B5C72F80B2F8007766A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00E3B5A82F80B2F6007766A8 /* Build configuration list for PBXProject "Taskly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E3B5C62F80B2F8007766A8 /* Debug */,
+				00E3B5C72F80B2F8007766A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00E3B5C32F80B2F8007766A8 /* Build configuration list for PBXNativeTarget "Taskly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E3B5C42F80B2F8007766A8 /* Debug */,
+				00E3B5C52F80B2F8007766A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		00E3B5D02F80B301007766A8 /* Taskly.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				00E3B5D32F80B301007766A8 /* Taskly.xcdatamodel */,
+			);
+			currentVersion = 00E3B5D32F80B301007766A8 /* Taskly.xcdatamodel */;
+			path = Taskly.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 00E3B5A52F80B2F6007766A8 /* Project object */;
+}
